@@ -6,3 +6,11 @@
     padding: 15px 0px;
     font-size: 13px;
 }
+.footer .brand {
+  font-weight: bold;
+  color: #ffffff;
+}
+.footer .author {
+  color: aqua;
+  font-weight: 600;
+}
